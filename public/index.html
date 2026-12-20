@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course enrolment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <h1>Semester 1, 2027 enrolment</h1>
+    <p>Choose up to 18 credits. Full classes and clashing times can’t be added.</p>
+  </header>
+
+  <main class="layout">
+    <section class="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title" class="visually-hidden">Available courses</h2>
+
+      <div class="toolbar">
+        <label class="search">
+          <span class="visually-hidden">Search courses</span>
+          <input id="search" type="search" placeholder="Search by code, title or lecturer" autocomplete="off">
+        </label>
+        <label class="check">
+          <input id="hide-full" type="checkbox">
+          <span>Hide full courses</span>
+        </label>
+      </div>
+
+      <ul id="course-list" class="course-list"></ul>
+      <p id="empty" class="empty" hidden>No courses match. Clear the search or show full courses.</p>
+    </section>
+
+    <aside class="panel" aria-live="polite">
+      <div id="panel"></div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
