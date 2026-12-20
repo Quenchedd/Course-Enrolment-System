@@ -863,6 +863,10 @@
     {
       "student_id": "S0001",
       "course_id": 5
+    },
+    {
+      "student_id": "S0001",
+      "course_id": 3
     }
   ]
 }
